@@ -1,13 +1,11 @@
 # africastalking-go
 
 Idiomatic Go SDK for the [Africa's Talking](https://africastalking.com) HTTP
-APIs. It mirrors the official [Node.js
-wrapper](https://github.com/AfricasTalkingLtd/africastalking-node.js) but
-follows Go conventions: per-service sub-packages, `context.Context` on every
-RPC, typed errors, and small focused types.
+APIs. Per-service sub-packages, `context.Context` on every RPC, typed errors,
+and small focused types.
 
-> Status: unofficial port. The API surface is stable but has not yet been
-> exercised against production traffic.
+> Status: the API surface is stable but has not yet been exercised against
+> production traffic.
 
 ## Installation
 
@@ -158,4 +156,4 @@ Tests use `net/http/httptest` and do not require network access.
 
 ## License
 
-MIT, matching the upstream Node.js SDK. See [`LICENSE`](./LICENSE).
+MIT. See [`LICENSE`](./LICENSE).

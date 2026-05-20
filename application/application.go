@@ -21,7 +21,7 @@ func New(t transport.Doer, userURL string) *Service {
 	return &Service{t: t, url: userURL}
 }
 
-// ApplicationData mirrors the wire shape returned by /user.
+// ApplicationData is the wire shape returned by /user.
 type ApplicationData struct {
 	UserData struct {
 		Balance string `json:"balance"`
@@ -43,8 +43,7 @@ func (s *Service) FetchApplicationData(ctx context.Context) (*ApplicationData, e
 	return &out, nil
 }
 
-// FetchAccount is an alias for FetchApplicationData kept for parity with the
-// Node SDK.
+// FetchAccount is an alias for FetchApplicationData.
 func (s *Service) FetchAccount(ctx context.Context) (*ApplicationData, error) {
 	return s.FetchApplicationData(ctx)
 }

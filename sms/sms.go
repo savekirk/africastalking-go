@@ -36,7 +36,7 @@ type SendParams struct {
 	To []string
 	// From is the sender ID or short code (optional).
 	From string
-	// SenderID is an alias for From, kept for parity with the Node SDK.
+	// SenderID is an alias for From.
 	SenderID string
 	// Message is the SMS body.
 	Message string
@@ -50,7 +50,7 @@ type SendParams struct {
 	RetryDurationInHours int
 }
 
-// SMSMessageData mirrors the wire shape returned by the bulk/premium send
+// SMSMessageData is the wire shape returned by the bulk/premium send
 // endpoints.
 type SMSMessageData struct {
 	Message    string      `json:"Message"`

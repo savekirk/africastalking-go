@@ -49,7 +49,7 @@ type Client struct {
 	WhatsApp    *whatsapp.Service
 	Token       *token.Service
 	Application *application.Service
-	// Account is an alias for Application, kept for parity with the Node SDK.
+	// Account is an alias for Application.
 	Account *application.Service
 
 	// USSD provides helpers for building USSD HTTP handlers.

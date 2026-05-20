@@ -20,7 +20,7 @@ func New(t transport.Doer, authURL string) *Service {
 	return &Service{t: t, url: authURL}
 }
 
-// AuthTokenResponse mirrors the wire shape returned by /auth-token/generate.
+// AuthTokenResponse is the wire shape returned by /auth-token/generate.
 type AuthTokenResponse struct {
 	Token       string `json:"token"`
 	Lifetime    string `json:"lifetimeInSeconds,omitempty"`

@@ -27,8 +27,8 @@ type Response struct {
 // Handler is the signature for caller-supplied USSD logic.
 type Handler func(ctx context.Context, r Request) (Response, error)
 
-// Service is the factory for HTTP handlers; it exists for parity with other
-// service packages so it can be hung off the Client.
+// Service is the factory for HTTP handlers so it can be hung off the Client
+// alongside the other services.
 type Service struct{}
 
 // New returns a Service.

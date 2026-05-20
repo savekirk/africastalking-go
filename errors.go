@@ -7,7 +7,7 @@ import (
 )
 
 // ValidationError indicates a problem with the request parameters supplied by
-// the caller (analogous to Joi validation failures in the Node.js SDK).
+// the caller.
 type ValidationError = errs.ValidationError
 
 // APIError represents a non-2xx response from the Africa's Talking API.
